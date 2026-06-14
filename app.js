@@ -7,8 +7,8 @@ addBtn.addEventListener("click", () => {
     mainDiv.innerHTML += `<div class="card" style="width: 18rem;">
   <div class="card-body">
     <h5 class="card-title">${note.value}</h5>
-    <a href="#" class="btn btn-primary" id="edit" onclick = "edit(event)">Edit</a>
-    <a href="#" class="btn btn-danger" id="dlt" onclick = "deleteNote(event)">Delete</a>
+    <a href="#" class="btn " id="edit" onclick = "edit(event)">Edit</a>
+    <a href="#" class="btn " id="dlt" onclick = "deleteNote(event)">Delete</a>
   </div>
 </div>`
 })
